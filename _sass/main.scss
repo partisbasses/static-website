@@ -1,4 +1,30 @@
-.pb {
+.PB-body {
   background-color: black;
-  color: white;
+  color: #F3F1E9;
+
+  margin: 0;
+
+  font-family: arial;
+  font-style: regular;
+
+}
+
+.PB-logo {
+  width: 600px;
+}
+
+.PB-grid {
+  grid-auto-rows: auto;
+}
+
+.PB-h1 {
+  font-size: 100px;
+}
+
+.PB-green-header {
+  background-color: #B0FF5D;
+  color: #10110A;
+  font-size: 70px;
+  height: 143px;
+  max-width: 100%;
 }
