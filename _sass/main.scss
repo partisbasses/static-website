@@ -5,7 +5,7 @@
   margin: 0;
 
   font-family: arial;
-  font-style: regular;
+  font-style: normal;
 
 }
 
@@ -21,10 +21,51 @@
   font-size: 100px;
 }
 
-.PB-green-header {
+.PB-product-category-title {
   background-color: #B0FF5D;
   color: #10110A;
   font-size: 70px;
   height: 143px;
   max-width: 100%;
+}
+
+.PB-product {}
+
+.PB-product-bulletpoint {
+  width: 200px;
+}
+
+.PB-footer {
+  background-color: #11120F;
+  display: flex;
+  flex-direction: column;
+  align-content: space-between; // maybe not useful
+  row-gap: 2.40rem;
+}
+
+.PB-footer-logo {
+  width: 20rem;
+  opacity: 0.50;
+}
+
+.PB-footer-link {
+  color: #F3F1E9;
+
+  font-family: arial; // TODO: find the right font
+  font-style: normal;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.PB-footer-legal-shit {
+  display: flex;
+  justify-content: space-between;
+}
+
+.PB-footer-copyright {
+  font-size: 0.85rem;
+}
+
+.PB-footer-link-to-legal-notices {
+  font-size: 0.62rem;
 }
