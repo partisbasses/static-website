@@ -1,5 +1,5 @@
 .PB-body {
-  background-color: black;
+  background-color: #060606;
   color: #F3F1E9;
 
   margin: 0;
@@ -14,7 +14,10 @@
 }
 
 .PB-grid {
-  grid-auto-rows: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 3.40rem;
+
 }
 
 .PB-h1 {
@@ -33,6 +36,27 @@
 
 .PB-product-bulletpoint {
   width: 200px;
+}
+
+.PB-call-to-action {
+  text-transform: uppercase;
+}
+
+.PB-call-to-action-title {
+  color: #83FF00;
+  font-size: 4rem;
+  font-width: condensed;
+  font-weight: lighter; 
+}
+
+.PB-linkto-brief {
+  background-color: #83FF00;
+
+  text-decoration: none;
+  color: #11120A;
+  font-size: 0.90rem;
+
+  padding: 1rem;
 }
 
 .PB-footer {
