@@ -88,6 +88,8 @@
 .PB-products-grid {
   display: flex;
   flex-direction: column;
+  gap: 2rem;
+  padding: 4rem 0 4rem 0;
 }
 
 .PB-products-grid > div:nth-child(even) {
