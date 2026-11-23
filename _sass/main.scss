@@ -86,30 +86,23 @@
 }
 
 .PB-products-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: repeat(5, auto);
+  display: flex;
+  flex-direction: column;
 }
 
 .PB-products-grid > div:nth-child(even) {
-  grid-column: 2;
+  align-self: flex-end; 
+
+  img {
+    grid-area: 1 / 3 / span 2 / 3;
+  }
 }
 
 .PB-products-grid > div:nth-child(odd) {
-  grid-column: 1 / span 2; // TODO: it does not works
+  img {
+    grid-area: 1 / 1 / span 2 / 1;
+  }
 }
-
-//.PB-products-grid > div:nth-child(3) {
-  //grid-area: 1 / 1 / span 2 / span 1;
-//}
-
-//.PB-products-grid > div:nth-child(4) {
-  //grid-area: 1 / 1 / span 2 / span 1;
-//}
-
-//.PB-products-grid > div:nth-child(5) {
-  //grid-area: 1 / 1 / span 2 / span 1;
-//}
 
 .PB-product-category-title {
   background-color: #83FF00;
@@ -124,14 +117,13 @@
 
 .PB-product {
   display: grid;
-  grid-template-columns: 1fr 3fr;
+  grid-template-columns: 4rem auto 4rem;
   grid-template-rows: 3fr 1fr;
 }
 
 .PB-product-bulletpoint {
   width: 3.75rem;
   // row start / column start / row end / column end
-  grid-area: 1 / 1 / span 2 / span 1;
 }
 
 .PB-product-title {
