@@ -88,7 +88,28 @@
 .PB-products-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(5, auto);
 }
+
+.PB-products-grid > div:nth-child(even) {
+  grid-column: 2;
+}
+
+.PB-products-grid > div:nth-child(odd) {
+  grid-column: 1 / span 2; // TODO: it does not works
+}
+
+//.PB-products-grid > div:nth-child(3) {
+  //grid-area: 1 / 1 / span 2 / span 1;
+//}
+
+//.PB-products-grid > div:nth-child(4) {
+  //grid-area: 1 / 1 / span 2 / span 1;
+//}
+
+//.PB-products-grid > div:nth-child(5) {
+  //grid-area: 1 / 1 / span 2 / span 1;
+//}
 
 .PB-product-category-title {
   background-color: #83FF00;
