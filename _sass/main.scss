@@ -16,6 +16,12 @@
   initial-value: #F3F1E9;
 }
 
+@property --left-indent-size {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 4;
+}
+
 
 .PB-body {
   background-color: var(--pb-black);
@@ -35,7 +41,6 @@
 
 .PB-grid {
   display: flex;
-  padding: 4rem;
   flex-direction: column;
   row-gap: 3.40rem;
 }
@@ -45,11 +50,13 @@
   font-weight: lighter; 
   font-size: 7rem;
   margin: 0;
+  padding: calc(var(--left-indent-size) * 1rem);
 }
 
 .PB-menu {
   display: flex;
   flex-direction: column;
+  margin: calc(var(--left-indent-size) * 1rem);
 }
 
 .PB-menu-item {
@@ -108,7 +115,7 @@
   display: flex;
   flex-direction: column;
   gap: 2rem;
-  padding: 4rem 0 4rem 0;
+  padding: 4rem 0 4rem calc(var(--left-indent-size) * 1rem);
 }
 
 .PB-products-grid > div:nth-child(even) {
@@ -131,7 +138,7 @@
   font-size: 4.3rem;
   font-width: condensed;
   font-weight: lighter;
-  padding: 2rem 0rem 2rem 0rem;
+  padding: 2rem 0rem 2rem calc(var(--left-indent-size) * 1rem);
   margin: 0;
   max-width: 100%;
 }
@@ -160,6 +167,7 @@
 }
 
 .PB-call-to-action {
+  padding: calc(var(--left-indent-size) * 1rem);
   text-transform: uppercase;
 }
 
@@ -182,7 +190,7 @@
 
 .PB-footer {
   background-color: #11120F;
-  padding: 4rem;
+  padding: calc(var(--left-indent-size) * 1rem);
   display: flex;
   flex-direction: column;
   align-content: space-between; // maybe not useful
