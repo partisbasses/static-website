@@ -125,7 +125,7 @@
   display: flex;
   flex-direction: column;
   gap: 2rem;
-  padding: 4rem 0 4rem calc(var(--left-indent-size) * 1rem);
+  padding: 4rem calc(var(--left-indent-size) * 1rem) 4rem calc(var(--left-indent-size) * 1rem);
 }
 
 .PB-products-grid > div:nth-child(even) {
