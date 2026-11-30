@@ -22,6 +22,12 @@
   initial-value: 4;
 }
 
+@property --space-between-sections {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 3;
+}
+
 
 .PB-body {
   background-color: var(--pb-black);
@@ -68,7 +74,7 @@
   grid-template-columns: 0.2fr 2.5fr 1.5fr 0.1fr;
   grid-template-rows: 1fr 2fr;
 
-  gap: 3rem;
+  gap: calc(var(--space-between-sections) * 1rem);
   padding-top: 2rem;
   padding-bottom: 2rem;
 }
@@ -171,7 +177,10 @@
 }
 
 .PB-call-to-action {
-  padding: calc(var(--left-indent-size) * 1rem);
+  display: flex;
+  flex-direction: column;
+  row-gap: 2.40rem;
+  padding-left: calc(var(--left-indent-size) * 1rem);
   text-transform: uppercase;
 }
 
@@ -180,6 +189,7 @@
   font-size: 4rem;
   font-width: condensed;
   font-weight: lighter; 
+  margin: 0;
 }
 
 .PB-linkto-brief {
@@ -189,6 +199,7 @@
   color: #11120A;
   font-size: 0.90rem;
 
+  align-self: start;
   padding: 1rem;
 }
 
