@@ -1,0 +1,47 @@
+.PB-team-title {
+  background-color: var(--pb-green);
+  color: #10110A;
+  font-size: 4.3rem;
+  font-width: condensed;
+  font-weight: lighter;
+  padding: 2rem 0rem 2rem calc(var(--left-indent-size) * 1rem);
+  margin: 0;
+  max-width: 100%;
+}
+
+.PB-team-member {
+  display: grid;
+  grid-template-columns: 0.2fr 6fr 3.8fr;
+  grid-template-rows: auto auto;
+  gap: calc(var(--default-grid-gap) * 1rem);  
+  padding: calc(var(--left-indent-size) * 1rem)
+}
+
+.PB-team-member-bulletpoint {
+  width: 3.75rem;
+
+  // row start / column start / row end / column end
+  grid-area: 1 / 1 / 1 / 1;
+}
+
+.PB-team-member-name {
+  font-size: 4.75rem; 
+ 
+  grid-area: 1 / 2 / 1 / 2;
+}
+
+.PB-team-member-bio {
+  font-size: 1rem;
+
+  grid-area: 2 / 2 / 2 / 3;
+}
+
+.PB-team-member-roles {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--pb-green);
+
+  grid-area: 1 / 3 / 1 / 3;
+  justify-self: end;
+  align-self: self-end;
+}

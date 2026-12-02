@@ -9,7 +9,7 @@
 .PB-products-grid {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: calc(var(--default-grid-gap) * 1rem);
   padding: 4rem calc(var(--left-indent-size) * 1rem) 4rem calc(var(--left-indent-size) * 1rem);
 }
 
@@ -42,7 +42,7 @@
   display: grid;
   grid-template-columns: 4rem auto 4rem;
   grid-template-rows: 1fr 0.8fr 4fr 0.2fr;
-  gap: 2rem;  
+  gap: calc(var(--default-grid-gap) * 1rem);
 }
 
 .PB-product-bulletpoint {
