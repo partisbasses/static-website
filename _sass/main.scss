@@ -28,9 +28,9 @@
   initial-value: 3;
 }
 
-//a {
-//  text-decoration: none;
-//}
+a {
+  text-decoration: none;
+}
 
 .PB-body {
   background-color: var(--pb-black);
@@ -55,19 +55,16 @@
 
   align-self: center;
 
-  text-decoration: none;
   color: var(--pb-text-color);
 }
 
 .PB-nav-link {
-  text-decoration: none;
   white-space: nowrap;
   color: var(--pb-text-color);
   padding: 0.5rem;
 }
 
 .PB-nav-button {
-  text-decoration: none;
   white-space: nowrap;
   background-color: var(--pb-text-color);
   color: var(--pb-black);
@@ -265,7 +262,6 @@
 .PB-cta-button {
   background-color: var(--pb-green);
 
-  text-decoration: none;
   color: #11120A;
   font-size: 0.90rem;
 
@@ -292,7 +288,6 @@
   font-family: arial; // TODO: find the right font
   font-style: normal;
   font-size: 1rem;
-  text-decoration: none;
 }
 
 .PB-footer-legal-shit {
