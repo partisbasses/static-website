@@ -1,0 +1,42 @@
+.PB-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.PB-nav {
+  display: flex;
+  flex-direction: row;
+  padding: calc(var(--left-indent-size) * 1rem);
+
+  align-self: center;
+
+  color: var(--pb-text-color);
+}
+
+.PB-nav-link {
+  white-space: nowrap;
+  color: var(--pb-text-color);
+  padding: 0.5rem;
+}
+
+.PB-nav-button {
+  white-space: nowrap;
+  background-color: var(--pb-text-color);
+  color: var(--pb-black);
+  padding: 0.5rem;
+  border-radius: 12%;
+}
+
+.PB-logo {
+  width: 50rem;
+  margin-left: -4rem;
+}
+
+.PB-h1 {
+  font-width: condensed;
+  font-weight: lighter; 
+  font-size: 7rem;
+  margin: 0;
+  padding: calc(var(--left-indent-size) * 1rem);
+}

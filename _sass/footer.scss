@@ -1,0 +1,33 @@
+.PB-footer {
+  background-color: #11120F;
+  padding: calc(var(--left-indent-size) * 1rem);
+  display: flex;
+  flex-direction: column;
+  row-gap: 2.40rem;
+}
+
+.PB-footer-logo {
+  width: 20rem;
+  margin: -2.5rem 0rem -2rem -1rem;
+}
+
+.PB-footer-link {
+  color: var(--pb-text-color);
+
+  font-family: arial; // TODO: find the right font
+  font-style: normal;
+  font-size: 1rem;
+}
+
+.PB-footer-legal-shit {
+  display: flex;
+  justify-content: space-between;
+}
+
+.PB-footer-copyright {
+  font-size: 0.85rem;
+}
+
+.PB-footer-link-to-legal-notices {
+  font-size: 0.62rem;
+}
