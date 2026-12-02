@@ -38,18 +38,6 @@
   max-width: 100%;
 }
 
-.PB-product-category-title-contact {
-  background-color: var(--pb-text-color);
-  color: #10110A;
-
-  font-size: 4.3rem;
-  font-width: condensed;
-  font-weight: lighter;
-  padding: 2rem 0rem 2rem calc(var(--left-indent-size) * 1rem);
-  margin: 0;
-  max-width: 100%;
-}
-
 .PB-product {
   display: grid;
   grid-template-columns: 4rem auto 4rem;
