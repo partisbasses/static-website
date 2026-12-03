@@ -34,6 +34,18 @@
   initial-value: 2;
 }
 
+@property --default-title-size {
+  syntax: "*";
+  inherits: false;
+  initial-value: 4.75;
+}
+
+@property --default-text-size {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1.50;
+}
+
 a {
   text-decoration: none;
 }
@@ -46,6 +58,7 @@ a {
 
   font-family: arial;
   font-style: normal;
+  font-size: calc(var(--default-text-size) * 1rem)
 }
 
 .PB-grid {

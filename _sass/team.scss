@@ -1,7 +1,7 @@
 .PB-team-title {
   background-color: var(--pb-green);
   color: #10110A;
-  font-size: 4.3rem;
+  font-size: calc((var(--default-title-size) - 0.40) * 1rem);
   font-width: condensed;
   font-weight: lighter;
   padding: 2rem 0rem 2rem calc(var(--left-indent-size) * 1rem);
@@ -25,19 +25,17 @@
 }
 
 .PB-team-member-name {
-  font-size: 4.75rem; 
+  font-size: calc(var(--default-title-size) * 1rem); 
  
   grid-area: 1 / 2 / 1 / 2;
 }
 
 .PB-team-member-bio {
-  font-size: 1rem;
-
   grid-area: 2 / 2 / 2 / 3;
 }
 
 .PB-team-member-roles {
-  font-size: 1.2rem;
+  font-size: calc((var(--default-title-size) - 0.20) * 1rem);
   font-weight: bold;
   color: var(--pb-green);
 
