@@ -71,6 +71,14 @@
     max-height: 22rem;
 }
 
+.PB-product-cta {
+  display: flex;
+  align-items: baseline;
+  gap: calc(var(--default-grid-gap) * 1rem);
+}
+
+// Rules for specific elements
+
 .PB-acast {
   height: 18rem;
 }

@@ -10,6 +10,7 @@
   padding: calc(var(--left-indent-size) * 1rem);
 
   align-self: center;
+  align-items: baseline;
 
   color: var(--pb-text-color);
 }
@@ -18,14 +19,6 @@
   white-space: nowrap;
   color: var(--pb-text-color);
   padding: 0.5rem;
-}
-
-.PB-nav-button {
-  white-space: nowrap;
-  background-color: var(--pb-text-color);
-  color: var(--pb-black);
-  padding: 0.5rem;
-  border-radius: 12%;
 }
 
 .PB-logo {

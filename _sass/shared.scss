@@ -67,6 +67,15 @@ a {
   row-gap: 3.40rem;
 }
 
+.PB-contact-button {
+  white-space: nowrap;
+  background-color: var(--pb-text-color);
+  color: var(--pb-black);
+  padding: calc((var(--default-text-size) - 1.2) * 1rem) calc((var(--default-text-size) - 0.9) * 1rem) calc((var(--default-text-size) - 1.2) * 1rem) calc((var(--default-text-size) - 0.9) * 1rem);
+//  border-radius: 12%;
+}
+
+
 .PB-arrow {
   width: calc(var(--default-text-size) * 1rem);
   height: calc(var(--default-text-size) * 1rem);
