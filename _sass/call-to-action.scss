@@ -2,7 +2,7 @@
   background-color: #0F0F0F;
   display: flex;
   flex-direction: column;
-  row-gap: 4rem;
+  row-gap: calc(var(--left-indent-size) * 1rem);
   padding-bottom: calc(var(--left-indent-size) * 1rem);
 }
 
@@ -19,8 +19,8 @@
 .PB-cta-section {
   display: flex;
   flex-direction: column;
-  padding-left: calc(var(--left-indent-size) * 1rem);
   text-transform: uppercase;
+  padding: calc(var(--left-indent-size) * 1rem);
 }
 
 .PB-cta-section-title {
