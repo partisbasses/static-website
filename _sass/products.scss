@@ -24,24 +24,27 @@
   padding: 4rem calc(var(--left-indent-size) * 1rem) 4rem calc(var(--left-indent-size) * 1rem);
 }
 
+.PB-products-grid > div:nth-child(odd) {
+  flex-direction: row;
+  padding-right: 30%;
+}
+
 .PB-products-grid > div:nth-child(even) {
   align-self: flex-end; 
 
   flex-direction: row-reverse;
-
   .PB-product-infos {
     align-items: end;
   }
-}
 
-.PB-products-grid > div:nth-child(odd) {
-  flex-direction: row;
+  padding-left: 30%;
+  text-align: right;
 }
 
 .PB-product {
     display: flex;
     align-items: baseline;
-    gap: calc(var(--default-grid-gap) * 1rem);
+    gap: calc((var(--default-grid-gap) - 1) * 1rem);
 }
 
 .PB-product-infos {
