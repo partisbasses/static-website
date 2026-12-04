@@ -71,6 +71,12 @@
     max-height: 22rem;
 }
 
+.PB-product-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--default-grid-gap) * 1rem);
+}
+
 .PB-product-cta {
   display: flex;
   align-items: baseline;
