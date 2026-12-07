@@ -2,17 +2,43 @@
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  padding: calc(var(--left-indent-size) * 1rem);
+}
+
+// When there is not enough space for the logo and nav to be displayed side to side, switch display direction
+@media (max-width: 73rem) {
+  .PB-header {
+    flex-direction: column;
+  }
 }
 
 .PB-nav {
   display: flex;
   flex-direction: row;
-  padding: calc(var(--left-indent-size) * 1rem);
 
   align-self: center;
   align-items: baseline;
 
   color: var(--pb-text-color);
+}
+
+// When there is enough space for the logo and nav to be displayed side to side but only if the nav is reduced by switching display direction
+@media (min-width: 73rem) and (max-width: 100rem) {
+  .PB-nav {
+    flex-direction: column;
+    align-self: end;
+    align-items: end;
+  }
+}
+
+// phone screen or very small screen : 56 rem == 900px
+// When there is not enough space to display the nav elements side to side, switch the display to reduce de taken space
+@media (max-width: 56rem) {
+  .PB-nav {
+    flex-direction: column;
+    align-self: start;
+    align-items: start;
+  }
 }
 
 .PB-nav-link {
@@ -22,8 +48,13 @@
 }
 
 .PB-logo {
-  width: 50rem;
-  margin-left: -4rem;
+  max-width: 50rem;
+}
+
+@media (min-width: 100rem) {
+  .PB-logo {
+    width: 50rem;
+  }
 }
 
 .PB-h1 {
