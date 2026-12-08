@@ -16,6 +16,12 @@
   initial-value: #F3F1E9;
 }
 
+@property --default-padding {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 1;
+}
+
 @property --left-indent-size {
   syntax: "<number>";
   inherits: false;

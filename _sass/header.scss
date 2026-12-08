@@ -60,7 +60,16 @@
 .PB-h1 {
   font-width: condensed;
   font-weight: lighter; 
-  font-size: 7rem;
+  font-size: clamp(1rem, 12vw, 7rem);
+  text-align: center;
   margin: 0;
-  padding: calc(var(--left-indent-size) * 1rem);
+  padding: calc(var(--default-padding) * 1rem);
+}
+
+// When the screen start getting big enough, add more padding and align the title left
+@media (min-width: 73rem) {
+  .PB-h1 {
+    padding: calc(var(--left-indent-size) * 1rem);
+    text-align: start;
+  }
 }
