@@ -67,7 +67,7 @@
 }
 
 // When the screen start getting big enough, add more padding and align the title left
-@media (min-width: 73rem) {
+@media (min-width: 60rem) {
   .PB-h1 {
     padding: calc(var(--left-indent-size) * 1rem);
     text-align: start;
