@@ -63,7 +63,7 @@
   font-size: clamp(1rem, 12vw, 7rem);
   text-align: center;
   margin: 0;
-  padding: calc(var(--default-padding) * 1rem);
+  padding: calc(var(--default-padding) * 1%);
 }
 
 // When the screen start getting big enough, add more padding and align the title left

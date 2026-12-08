@@ -16,10 +16,11 @@
   initial-value: #F3F1E9;
 }
 
+// Meant to be used as a percentage
 @property --default-padding {
   syntax: "<number>";
   inherits: false;
-  initial-value: 1;
+  initial-value: 6;
 }
 
 @property --left-indent-size {

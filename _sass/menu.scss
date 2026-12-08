@@ -1,7 +1,14 @@
 .PB-menu {
   display: flex;
   flex-direction: column;
-  margin: calc(var(--left-indent-size) * 1rem);
+  margin: calc(var(--default-padding) * 1%);
+}
+
+// When the screen size is over 900px wide, lock the margin size.
+@media (min-width: 900px) {
+  .PB-menu {
+    margin: calc(var(--left-indent-size) * 1rem);
+  }
 }
 
 .PB-menu-item {
