@@ -12,16 +12,30 @@
   font-size: calc((var(--default-title-size) - 0.40) * 1rem);
   font-width: condensed;
   font-weight: lighter;
-  padding: 2rem 0rem 2rem calc(var(--left-indent-size) * 1rem);
+  padding: 2rem 0rem 2rem calc(var(--default-padding) * 1%);
   margin: 0;
   max-width: 100%;
+}
+
+// OVER 900px wide: lock padding size.
+@media (min-width: 900px) {
+  .PB-product-category-title {
+    padding: 2rem 0rem 2rem calc(var(--left-indent-size) * 1rem);
+  }
 }
 
 .PB-products-grid {
   display: flex;
   flex-direction: column;
   gap: calc(var(--default-grid-gap) * 1rem);
-  padding: 4rem calc(var(--left-indent-size) * 1rem) 4rem calc(var(--left-indent-size) * 1rem);
+  padding: 4rem calc(var(--default-padding) * 1%) 4rem calc(var(--default-padding) * 1%);
+}
+
+// OVER 900px wide: lock padding size.
+@media (min-width: 900px) {
+  .PB-products-grid {
+    padding: 4rem calc(var(--left-indent-size) * 1rem) 4rem calc(var(--left-indent-size) * 1rem);
+  }
 }
 
 .PB-products-grid > div:nth-child(odd) {
