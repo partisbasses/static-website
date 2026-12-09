@@ -9,7 +9,7 @@
 .PB-product-category-title {
   background-color: var(--pb-green);
   color: #10110A;
-  font-size: calc((var(--default-title-size) - 0.40) * 1rem);
+  font-size: clamp(2.75rem, 10vw, calc((var(--default-title-size) - 0.40) * 1rem));
   font-width: condensed;
   font-weight: lighter;
   padding: 2rem 0rem 2rem calc(var(--default-padding) * 1%);
@@ -38,28 +38,30 @@
   }
 }
 
-.PB-products-grid > div:nth-child(odd) {
-  flex-direction: row;
-  padding-right: 30%;
-}
+// OVER 900px wide: Add Kinkonsse.
+@media (min-width: 900px) {
+  .PB-products-grid > div:nth-child(odd) {
+    flex-direction: row;
+    padding-right: 30%;
+  } 
 
-.PB-products-grid > div:nth-child(even) {
-  align-self: flex-end; 
+  .PB-products-grid > div:nth-child(even) {
+    padding-left: 30%;
+    align-self: flex-end; 
 
-  flex-direction: row-reverse;
-  .PB-product-infos {
-    align-items: end;
+    flex-direction: row-reverse;
+    .PB-product-infos {
+      align-items: end;
+    }
+
+    text-align: right;
   }
-
-  padding-left: 30%;
-  text-align: right;
 }
 
 .PB-product {
     display: flex;
     align-items: baseline;
     gap: calc((var(--default-grid-gap) - 1) * 1rem);
-    padding: calc(var(--left-indent-size) * 1rem);
 }
 
 .PB-product-infos {
@@ -69,15 +71,34 @@
 }
 
 .PB-product-bulletpoint {
-  width: 3.75rem;
+  display: none;
+}
+
+// OVER 900px wide: Display the bulletpoint.
+@media (min-width: 900px) {
+  .PB-product-bulletpoint {
+    display: block;
+    width: 3.75rem;
+  }
 }
 
 .PB-product-title {
-  font-size: calc(var(--default-title-size) * 1rem);
+  font-size: clamp(2.75rem, 10vw, calc(var(--default-title-size) * 1rem));
+}
+
+.PB-product-desc {
+  font-size: clamp(.5rem, 10vw, calc(var(--default-text-size) * 1rem));
 }
 
 .PB-product-example > a > img {
+  max-width: 100%; 
+  height: auto; 
+}
+
+@media (min-width: 900px) {
+  .PB-product-example > a > img {
     max-height: 22rem;
+  }
 }
 
 // Setting made for vertical videos \\
@@ -101,4 +122,17 @@
 
 .PB-acast {
   height: 18rem;
+}
+
+.PB-youtube {
+  max-width: 100%; 
+  height: auto; 
+}
+
+// OVER 900px wide: Increase img size.
+@media (min-width: 900px) {
+  .PB-youtube {
+    max-width: 560;
+    max-height: 315;
+  }
 }
