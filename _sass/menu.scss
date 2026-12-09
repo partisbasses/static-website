@@ -1,13 +1,17 @@
 .PB-menu {
   display: flex;
   flex-direction: column;
-  margin: calc(var(--default-padding) * 1%);
+  margin-left: calc(var(--default-padding) * 1%);
+  margin-right: calc(var(--default-padding) * 1%);
+  margin-top: calc(var(--default-padding) * 1%);
 }
 
 // When the screen size is over 900px wide, lock the margin size.
 @media (min-width: 900px) {
   .PB-menu {
-    margin: calc(var(--left-indent-size) * 1rem);
+    margin-left: calc(var(--left-indent-size) * 1rem);
+    margin-right: calc(var(--left-indent-size) * 1rem);
+    margin-top: calc(var(--left-indent-size) * 1rem);
   }
 }
 
@@ -17,12 +21,22 @@
   border-top-color: var(--pb-text-color);
 
   display: grid;
-  grid-template-columns: 0.2fr 2.5fr 1.5fr 0.1fr;
-  grid-template-rows: 1fr 2fr;
+  grid-template-columns: 0.2fr 2.7fr 0.1fr;
+  grid-template-rows: auto auto auto;
 
-  gap: calc(var(--space-between-sections) * 1rem);
   padding-top: 2rem;
   padding-bottom: 2rem;
+}
+
+// OVER 900px wide :
+// Lock gap size. Increase row size.
+// Add 1 column and Remove 1 row to the grid layout.
+@media (min-width: 900px) {
+  .PB-menu-item {
+    grid-template-columns: 0.1fr 2.5fr 1.6fr 0.1fr;
+    grid-template-rows: .5fr 1.5fr;
+    grid-column-gap: calc(var(--space-between-sections) * 1rem);
+  }
 }
 
 .PB-menu-item-number {
@@ -37,16 +51,27 @@
 .PB-menu-item-title {
   font-size: 2.75rem;
   grid-area: 1 / 2 / span 1 / span 1;
+  padding-bottom: 6%;
 }
 
 .PB-menu-item-desc {
   grid-area: 2 / 2 / span 1 / span 1;
+  padding-bottom: 6%;
 }
 
 .PB-menu-item-actions {
   color: #A6A69F;
   font-size: .81rem;
-  grid-area: 2 / 3 / span 1 / span 1;
+  grid-area: 3 / 2 / span 1 / span 1;
+  padding-bottom: 6%;
+}
+
+// OVER 900px wide:
+// Move description to another place in the grid.
+@media (min-width: 900px) {
+  .PB-menu-item-actions {
+    grid-area: 2 / 3 / span 1 / span 1;
+  }
 }
 
 .PB-menu-item-shortcut {
@@ -55,5 +80,13 @@
   
   color: var(--pb-green);
 
-  grid-area: 1 / 4 / span 1 / span 1;
+  grid-area: 1 / 3 / span 1 / span 1;
+}
+
+// OVER 900px wide:
+// Move shortcut to another place in the grid.
+@media (min-width: 900px) {
+  .PB-menu-item-shortcut {
+    grid-area: 1 / 4 / span 1 / span 1;
+  }
 }
