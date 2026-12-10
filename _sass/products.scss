@@ -107,8 +107,10 @@
 }
 
 .PB-product-ctas {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  justify-content: flex-start;
   gap: calc(var(--default-grid-gap) * 1rem);
 }
 
@@ -116,6 +118,15 @@
   display: flex;
   align-items: baseline;
   gap: calc(var(--default-grid-gap) * 1rem);
+}
+
+.PB-product-cta-title {
+  justify-self: start;
+}
+
+.PB-cta-clk {
+  justify-self: start;
+  align-self: center;
 }
 
 // Rules for specific elements
