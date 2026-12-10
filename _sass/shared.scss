@@ -44,7 +44,20 @@
 @property --default-title-size {
   syntax: "*";
   inherits: false;
+  initial-value: 2.75;
+}
+
+@property --big-title-size {
+  syntax: "*";
+  inherits: false;
   initial-value: 4.75;
+}
+
+// Meant to be used as vw units
+@property --default-text-proportionaity-factor {
+  syntax: "*";
+  inherits: false;
+  initial-value: 10;
 }
 
 @property --default-text-size {
