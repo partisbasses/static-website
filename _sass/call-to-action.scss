@@ -2,30 +2,50 @@
   background-color: #0F0F0F;
   display: flex;
   flex-direction: column;
-  row-gap: calc(var(--left-indent-size) * 1rem);
   padding-bottom: calc(var(--left-indent-size) * 1rem);
+}
+
+// OVER 900px wide: Lock Padding.
+@media (min-width 900px) {
+  .PB-call-to-action {
+    row-gap: calc(var(--left-indent-size) * 1rem);
+  }
 }
 
 .PB-cta-header {
   background-color: var(--pb-green);
   color: #10110A;
-  font-size: calc((var(--big-title-size) - 0.40) * 1rem);
+  font-size: clamp(calc(var(--default-title-size) * 1rem),  calc(var(--default-text-proportionality-factor) * 1vw), calc((var(--big-title-size) - 0.40) * 1rem));
   font-width: condensed;
   font-weight: lighter;
-  padding: 2rem 0rem 2rem calc(var(--left-indent-size) * 1rem);
+  padding: 2rem 0rem 2rem calc(var(--default-padding) * 1%);
   margin: 0;
+}
+
+// OVER 900px wide: Lock Padding.
+@media (min-width 900px) {
+  .PB-cta-header {
+    padding-left: calc(var(--left-indent-size) * 1rem); 
+  }
 }
 
 .PB-cta-section {
   display: flex;
   flex-direction: column;
   text-transform: uppercase;
-  padding: calc(var(--left-indent-size) * 1rem);
+  padding: calc(var(--default-padding) * 1%);
+}
+
+// OVER 900px wide: Lock Padding.
+@media (min-width 900px) {
+  .PB-cta-section {
+    padding: calc(var(-left-indent-size) * 1rem); 
+  }
 }
 
 .PB-cta-section-title {
   color: var(--pb-text-color);
-  font-size: calc(var(--default-title-size) * 1rem);
+  font-size: clamp(calc(var(--default-title-size) * 1rem), calc(var(--default-text-proportionality-factor) * 1vw), calc(var(--big-title-size) * 1rem));
   font-width: condensed;
   font-weight: lighter; 
   margin: 0 0 2rem 0;
@@ -38,4 +58,6 @@
 
   align-self: start;
   padding: 1rem;
+
+  font-size: clamp(0.5rem, 4vw, calc(var(--default-text-size) * 1rem));
 }
