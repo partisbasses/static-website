@@ -1,26 +1,42 @@
 .PB-footer {
   background-color: #11120F;
-  padding: calc(var(--left-indent-size) * 1rem);
+  padding: calc(var(--default-padding) * 1%);
   display: flex;
   flex-direction: column;
-  row-gap: 2.40rem;
+  row-gap: 1.30rem;
+}
+
+// OVER 900px wide: Lock Padding Size. Increase gap size.
+@media (min-width: 900px) {
+  .PB-footer {
+    padding: calc(var(--left-indent-size) * 1rem);
+    row-gap: 2.40rem;
+  }
 }
 
 .PB-footer-logo {
   width: 20rem;
-  margin: -2.5rem 0rem -2rem -1rem;
+  margin: 0rem 0rem -2rem -1rem;
+}
+
+// OVER 900px wide: Lock Padding Size.
+@media (min-width: 900px) {
+  .PB-footer-logo {
+    margin: -2.5rem 0rem -2rem -1rem;
+  }
 }
 
 .PB-footer-link {
   color: var(--pb-text-color);
 
-  font-family: arial; // TODO: find the right font
+  font-family: arial;
   font-style: normal;
   font-size: 1rem;
 }
 
-.PB-footer-legal-shit {
+.PB-footer-infos {
   display: flex;
+  flex-direction: column;
   justify-content: space-between;
 }
 
@@ -28,6 +44,6 @@
   font-size: 0.85rem;
 }
 
-.PB-footer-link-to-legal-notices {
-  font-size: 0.62rem;
+.PB-thanksto {
+  font-size: 0.85rem;
 }
